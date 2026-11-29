@@ -74,4 +74,4 @@ This project demonstrates how data analytics and visualization can be used to un
 The Power BI dashboard provides an interactive way to explore startup pitches, investment amounts, successful deals, and shark participation.
 
 ## Author
-Data Analytics Internship Project
+BELLALA AKHILA
