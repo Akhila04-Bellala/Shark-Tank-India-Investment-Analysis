@@ -49,6 +49,9 @@ No missing values or duplicate rows were identified during the initial checks.
 - Pitches by Episode – Column Chart
 - Shark Participation – Bar Chart
 - Investment per Shark – Bar Chart
+## Dashboard Preview
+
+![Shark Tank India Dashboard](Dashboard/Dashboard.png)
 
 ## Interactive Filters
 - Episode Number
